@@ -1,0 +1,7 @@
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.csproj.AssemblyReference.cache
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.AssemblyInfoInputs.cache
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.AssemblyInfo.cs
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.csproj.CoreCompileInputs.cache
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.MvcApplicationPartsAssemblyInfo.cs
+C:\FiapImobiliaria\Fiap.Api\obj\Debug\net9.0\Fiap.Api.MvcApplicationPartsAssemblyInfo.cache
